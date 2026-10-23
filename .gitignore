@@ -1,0 +1,10 @@
+build/
+*.o
+*.so
+*.a
+*.exe
+cmake-build-*/
+.vscode/
+*.dat
+*.bin
+*.vcd
